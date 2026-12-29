@@ -57,8 +57,8 @@ export default function TerminalIntro({ onComplete }: Props) {
       });
       return;
     }
-    const t = setTimeout(() => setTypedChars((c) => c + 1), 28);
-    return () => clearTimeout(t);
+    const timeoutId = setTimeout(() => setTypedChars((c) => c + 1), 28);
+    return () => clearTimeout(timeoutId);
   }, [typingLine, typedChars]);
 
   return (
